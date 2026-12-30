@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import {
   MessageCircle, Users, Compass, Settings, Search,
-  Plus, Send, Hash, MoreHorizontal, Phone, Video,
+  Plus, Send, MoreHorizontal, Phone, Video,
   Smile, Paperclip, Bell, Zap
 } from 'lucide-react'
 import './App.css'
